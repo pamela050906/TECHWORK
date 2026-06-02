@@ -1,0 +1,105 @@
+/* Estilos para botones de autenticación */
+
+/* Botón de Cerrar Sesión */
+.btn-cerrar-sesion {
+    background: linear-gradient(135deg, #6f42c1, #5a32a3);
+    border: none;
+    color: white;
+    font-weight: 600;
+    padding: 8px 16px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 4px rgba(111, 66, 193, 0.3);
+}
+
+.btn-cerrar-sesion:hover {
+    background: linear-gradient(135deg, #5a32a3, #4c2a8a);
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(111, 66, 193, 0.4);
+}
+
+.btn-cerrar-sesion:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 4px rgba(111, 66, 193, 0.3);
+}
+
+/* Botón de Iniciar Sesión */
+.btn-iniciar-sesion {
+    background: linear-gradient(135deg, #007bff, #0056b3);
+    border: none;
+    color: white;
+    font-weight: 600;
+    padding: 8px 16px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 4px rgba(0, 123, 255, 0.3);
+}
+
+.btn-iniciar-sesion:hover {
+    background: linear-gradient(135deg, #0056b3, #004085);
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 123, 255, 0.4);
+}
+
+.btn-iniciar-sesion:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 4px rgba(0, 123, 255, 0.3);
+}
+
+/* Botón grande para páginas sin navbar */
+.btn-danger.btn-lg {
+    background: linear-gradient(135deg, #6f42c1, #5a32a3);
+    border: none;
+    color: white;
+    font-weight: 600;
+    padding: 12px 24px;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 8px rgba(111, 66, 193, 0.3);
+    font-size: 1.1rem;
+}
+
+.btn-danger.btn-lg:hover {
+    background: linear-gradient(135deg, #5a32a3, #4c2a8a);
+    color: white;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(111, 66, 193, 0.4);
+}
+
+.btn-danger.btn-lg:active {
+    transform: translateY(-1px);
+    box-shadow: 0 3px 6px rgba(111, 66, 193, 0.3);
+}
+
+/* Animación de pulso para botones importantes */
+@keyframes pulse {
+    0% {
+        box-shadow: 0 0 0 0 rgba(111, 66, 193, 0.7);
+    }
+    70% {
+        box-shadow: 0 0 0 10px rgba(111, 66, 193, 0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(111, 66, 193, 0);
+    }
+}
+
+.btn-cerrar-sesion.pulse {
+    animation: pulse 2s infinite;
+}
+
+/* Responsive para botones */
+@media (max-width: 768px) {
+    .btn-cerrar-sesion,
+    .btn-iniciar-sesion {
+        padding: 6px 12px;
+        font-size: 0.9rem;
+    }
+    
+    .btn-danger.btn-lg {
+        padding: 10px 20px;
+        font-size: 1rem;
+    }
+}
